@@ -37,6 +37,7 @@ WebMunafa/
 │── page.py        # Streamlit UI
 │── .env           # API keys (not included in repo)
 │── README.md      # Project documentation
+│── model.py       # Check available model of gemini 
 ```
 
 ---
